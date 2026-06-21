@@ -21,7 +21,7 @@ const collections = [
     title: "Evening Royale",
     subtitle: "For Every Glam Occasion",
     tag: "Best Sellers",
-    image: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=900&q=80&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=900&q=80&auto=format&fit=crop",
     accent: "#6B21A8",
   },
   {

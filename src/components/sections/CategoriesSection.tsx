@@ -17,7 +17,7 @@ const categories = [
   {
     name: "Tops",
     count: "80+ styles",
-    image: "https://images.unsplash.com/photo-1594938298603-c8148c4b4c7c?w=600&q=80&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80&auto=format&fit=crop",
     color: "#6B21A8",
   },
   {
